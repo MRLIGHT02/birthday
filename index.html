@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Shweta ❤️ | A Celebration of Love</title>
+  <meta name="description" content="A magical, romantic birthday surprise webpage created exclusively for the most beautiful girl, Shweta." />
+  
+  <!-- Favicon Heart -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Ambient Particles (Petals & Hearts) -->
+  <canvas id="ambientCanvas"></canvas>
+
+  <!-- Fullscreen Fireworks Canvas -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- ========================================================================
+       1. GRAND SURPRISE ENTRY OVERLAY (FIRST SCREEN EXPERIENCE)
+       ======================================================================== -->
+  <div class="entry-overlay" id="entryOverlay">
+    <div class="entry-content">
+      <div class="entry-badge">
+        <span>✨</span> A Very Special Celebration <span>✨</span>
+      </div>
+      <h1 class="entry-title">Happy Birthday, Shweta</h1>
+      <p class="entry-subtitle">
+        A world of magic, heartfelt memories, and infinite love made exclusively for you.
+      </p>
+
+      <!-- 3D Gift Box Animation -->
+      <div class="gift-box-wrapper" id="giftBoxWrapper" title="Click to Open Your Surprise!">
+        <div class="gift-box">
+          <div class="gift-ribbon-v"></div>
+          <div class="gift-ribbon-h"></div>
+          <div class="gift-bow">
+            <div class="bow-left"></div>
+            <div class="bow-right"></div>
+            <div class="bow-center"></div>
+          </div>
+          <div class="gift-pulse-heart">🎁</div>
+        </div>
+      </div>
+
+      <button class="open-surprise-btn" id="openSurpriseBtn">
+        <span>Open Your Surprise</span>
+        <span>✨</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       2. FLOATING AUDIO CONTROLLER (ROMANTIC AMBIENCE)
+       ======================================================================== -->
+  <div class="floating-music-btn" id="musicToggleBtn" title="Toggle Romantic Music">
+    <div class="music-disk">
+      <span>♫</span>
+    </div>
+    <div class="music-info">
+      <div class="music-bars">
+        <div class="music-bar"></div>
+        <div class="music-bar"></div>
+        <div class="music-bar"></div>
+        <div class="music-bar"></div>
+      </div>
+      <span class="music-label">Romantic Music: Off ♫</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       3. TOP NAVIGATION BAR
+       ======================================================================== -->
+  <header class="top-nav">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span>Shweta</span>
+        <span style="font-size: 1.2rem;">❤️</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#cakeSection" class="nav-link"><span>🎂</span> The Cake</a></li>
+        <li><a href="#letterSection" class="nav-link"><span>💌</span> Love Letter</a></li>
+        <li><a href="#gallerySection" class="nav-link"><span>📸</span> Memories</a></li>
+        <li><a href="#videoSection" class="nav-link"><span>🎥</span> Special Reel</a></li>
+        <li><a href="#reasonsSection" class="nav-link"><span>💕</span> Why I Adore You</a></li>
+        <li><a href="#finaleSection" class="nav-link"><span>🎆</span> Fireworks</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========================================================================
+       MAIN CONTENT CONTAINER
+       ======================================================================== -->
+  <main class="main-content">
+
+    <!-- ======================================================================
+         4. HERO SECTION
+         ====================================================================== -->
+    <section class="section hero-section" id="hero">
+      <div class="hero-card">
+        
+        <!-- Glowing Portrait Avatar -->
+        <div class="hero-avatar-wrapper">
+          <div class="hero-avatar-ring"></div>
+          <div class="hero-avatar-frame">
+            <img src="thumbs/img.jpeg" alt="Beautiful Shweta" class="hero-avatar-img" />
+          </div>
+          <div class="hero-floating-badge" title="Queen of My Heart">👑</div>
+        </div>
+
+        <div class="section-tag">
+          <span>💖</span> Celebrating the Most Beautiful Girl in My World <span>💖</span>
+        </div>
+
+        <h1 class="hero-greeting">Happy Birthday, Shweta!</h1>
+        
+        <p class="hero-subtitle-quote">
+          “In all the world, there is no heart for me like yours.<br />
+          In all the world, there is no love for you like mine.”
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cakeSection" class="action-btn-primary">
+            <span>Make a Birthday Wish</span>
+            <span>🎂</span>
+          </a>
+          <a href="#letterSection" class="action-btn-secondary">
+            <span>Read My Not Love Letter</span>
+            <span>💌</span>
+          </a>
+          <a href="#gallerySection" class="action-btn-secondary">
+            <span>Our Moments</span>
+            <span>📸</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. INTERACTIVE 3D BIRTHDAY CAKE & CANDLE BLOWING
+         ====================================================================== -->
+    <section class="section" id="cakeSection">
+      <div class="section-header">
+        <div class="section-tag">Make A Wish • 11:11</div>
+        <h2 class="section-title">The Birthday <span>Cake Ceremony</span></h2>
+        <p class="section-desc">
+          Close your eyes, make the sweetest wish in your heart, and blow out the candles!
+        </p>
+      </div>
+
+      <div class="cake-card">
+        <p class="cake-instructions">
+          <span>✨</span> Tap the flame or button below to blow out your candles <span>✨</span>
+        </p>
+
+        <!-- CSS 3D Birthday Cake -->
+        <div class="cake-stage">
+          <div class="cake-plate"></div>
+
+          <!-- Bottom Tier -->
+          <div class="cake-tier-1">
+            <div class="cake-frosting-1"></div>
+            <div class="cake-decor-pearls">
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+            </div>
+          </div>
+
+          <!-- Middle Tier -->
+          <div class="cake-tier-2">
+            <div class="cake-frosting-2"></div>
+            <div class="cake-decor-pearls">
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+              <div class="pearl"></div>
+            </div>
+          </div>
+
+          <!-- Top Tier -->
+          <div class="cake-tier-3">
+            <div class="cake-frosting-3"></div>
+            <div class="cake-banner">Shweta ❤️</div>
+
+            <!-- Glowing Candles -->
+            <div class="candles-row">
+              <div class="candle">
+                <div class="candle-wick"></div>
+                <div class="candle-flame" title="Tap flame to blow out"></div>
+                <div class="smoke"></div>
+              </div>
+              <div class="candle">
+                <div class="candle-wick"></div>
+                <div class="candle-flame" title="Tap flame to blow out"></div>
+                <div class="smoke"></div>
+              </div>
+              <div class="candle">
+                <div class="candle-wick"></div>
+                <div class="candle-flame" title="Tap flame to blow out"></div>
+                <div class="smoke"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blow Buttons -->
+        <div class="blow-btn-group">
+          <button class="blow-cake-btn" id="blowCakeBtn">
+            <span>Blow Out The Candles</span>
+            <span>💨🎂</span>
+          </button>
+          <button class="relight-btn" id="relightBtn">
+            <span>Light The Candles Again</span>
+            <span>✨</span>
+          </button>
+        </div>
+
+        <!-- Secret Wish Card (Revealed upon blowing candles) -->
+        <div class="wish-reveal-card" id="wishRevealCard">
+          <h3 class="wish-reveal-title">Happy Birthday, My Love Shweta! 💖</h3>
+          <p class="wish-reveal-text">
+            May this new year of your life be filled with endless smiles, peace, boundless love, and the realization of every dream you carry in your beautiful heart. Seeing you happy is my greatest joy. You deserve the entire universe and every single star in the sky!
+          </p>
+          <div class="wish-reveal-signature">Always & Forever by your side, With All My Love ❤️</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. INTERACTIVE LOVE LETTER
+         ====================================================================== -->
+    <section class="section" id="letterSection">
+      <div class="section-header">
+        <div class="section-tag">A Letter From The Heart</div>
+        <h2 class="section-title">A Special <span>Love Letter</span> For You</h2>
+        <p class="section-desc">Words crafted straight from my soul to celebrate the miracle that is you.</p>
+      </div>
+
+      <div class="letter-wrapper">
+        <div class="envelope-container" id="envelopeBox" title="Click to Open or Close the Letter">
+          <div class="wax-seal">💌</div>
+          <p class="envelope-prompt">Tap the Wax Seal to Open Your Letter</p>
+          <p class="envelope-subtext">A Personal Message Just For Shweta</p>
+        </div>
+
+        <!-- Unrolled Parchment Letter -->
+        <div class="letter-paper" id="letterPaper">
+          <h3 class="letter-salutation">My Dearest Shweta,</h3>
+          <div class="letter-body">
+            <p>
+              Happy Birthday, my beautiful girl! On this special day, as we celebrate the moment the universe welcomed you, I find myself overwhelmed with gratitude for having you in my life.
+            </p>
+            <p>
+              From the gentle way your eyes light up when you laugh, to the kindness and grace you carry wherever you go, you bring an inexplicable magic into everything you touch. You have this incredible power to turn an ordinary afternoon into an unforgettable memory, and you make my world brighter simply by being in it.
+            </p>
+            <p>
+              I cherish every conversation we share, every quiet smile, and every dream we talk about. You are not only the most gorgeous person I know, but also the gentlest soul, the warmest heart, and my greatest comfort.
+            </p>
+            <p>
+              As you step into another wonderful year of life, I wish you endless adventures, good health, wild dreams that come true, and a heart that always knows how deeply and unconditionally you are loved.
+            </p>
+          </div>
+          <div class="letter-signoff">
+            Yours now and forever,<br />
+            <strong>With all my heart & soul ❤️</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. PHOTO GALLERY: CHERISHED MEMORIES
+         ====================================================================== -->
+    <section class="section" id="gallerySection">
+      <div class="section-header">
+        <div class="section-tag">Captured In Time</div>
+        <h2 class="section-title">Our Cherished <span>Memories</span></h2>
+        <p class="section-desc">Every photograph tells the story of an unforgettable moment with you.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Moments (15) ✨</button>
+        <button class="filter-btn" data-filter="portrait">Portraits 🌸</button>
+        <button class="filter-btn" data-filter="candid">Candid Smiles 💫</button>
+      </div>
+
+      <!-- Polaroid Photo Grid (Dynamically Populated) -->
+      <div class="photo-grid" id="photoGrid">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. VIDEO CINEMA SPOTLIGHT
+         ====================================================================== -->
+    <section class="section" id="videoSection">
+      <div class="section-header">
+        <div class="section-tag">Motion & Magic</div>
+        <h2 class="section-title">A Special <span>Video Reel</span></h2>
+        <p class="section-desc">Some moments are so breathtaking that only a moving memory can do them justice.</p>
+      </div>
+
+      <div class="video-showcase-card">
+        <div class="video-frame-container">
+          <video 
+            class="video-player" 
+            controls 
+            playsinline 
+            preload="metadata"
+            poster="video-poster.jpg"
+          >
+            <source src="IMG_1895.MOV" type="video/quicktime" />
+            <source src="IMG_1895.MOV" type="video/mp4" />
+            Your browser does not support video playback.
+          </video>
+        </div>
+
+        <div class="video-quote-box">
+          <p class="video-quote">
+            “Watching you laugh and live freely is my favorite scene in the world. Forever enchanted by your presence.”
+          </p>
+          <div class="video-author">— Always Shweta's Biggest Admirer ❤️</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. REASONS WHY I ADORE YOU
+         ====================================================================== -->
+    <section class="section" id="reasonsSection">
+      <div class="section-header">
+        <div class="section-tag">Straight From The Heart</div>
+        <h2 class="section-title">Things I <span>Adore About You</span></h2>
+        <p class="section-desc">Just a few of the million reasons why you mean everything to me.</p>
+      </div>
+
+      <div class="reasons-grid">
+        
+        <div class="reason-card">
+          <span class="reason-num">01</span>
+          <div class="reason-icon">🌸</div>
+          <h3 class="reason-title">Your Radiant Smile</h3>
+          <p class="reason-desc">
+            The way your entire face lights up when you smile can melt away any worry. It is pure sunshine, warm and infectious.
+          </p>
+        </div>
+
+        <div class="reason-card">
+          <span class="reason-num">02</span>
+          <div class="reason-icon">🕊️</div>
+          <h3 class="reason-title">Your Gentle Heart</h3>
+          <p class="reason-desc">
+            The effortless kindness, empathy, and deep compassion you show to everyone around you makes you rare and precious.
+          </p>
+        </div>
+
+        <div class="reason-card">
+          <span class="reason-num">03</span>
+          <div class="reason-icon">✨</div>
+          <h3 class="reason-title">The Sparkle In Your Eyes</h3>
+          <p class="reason-desc">
+            Whenever you talk about things you love, your eyes sparkle with a brilliance that captivates me every single time.
+          </p>
+        </div>
+
+        <div class="reason-card">
+          <span class="reason-num">04</span>
+          <div class="reason-icon">🎶</div>
+          <h3 class="reason-title">Your Sweet Laughter</h3>
+          <p class="reason-desc">
+            There is no melody in the universe sweeter than the sound of your unfiltered, genuine laughter.
+          </p>
+        </div>
+
+        <div class="reason-card">
+          <span class="reason-num">05</span>
+          <div class="reason-icon">🏡</div>
+          <h3 class="reason-title">My Safe Haven</h3>
+          <p class="reason-desc">
+            With you, I can be 100% myself without fear. You bring a sense of calm, peace, and home that nowhere else provides.
+          </p>
+        </div>
+
+        <div class="reason-card">
+          <span class="reason-num">06</span>
+          <div class="reason-icon">💫</div>
+          <h3 class="reason-title">Our Tomorrow</h3>
+          <p class="reason-desc">
+            Every tomorrow is exciting because you are in it. I look forward to celebrating a hundred more birthdays by your side.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. FINALE & FIREWORKS SECTION
+         ====================================================================== -->
+    <section class="section finale-section" id="finaleSection">
+      <div class="finale-card">
+        <div class="section-tag">Grand Birthday Finale</div>
+        <h2 class="finale-title">Let’s Light Up The Sky For Shweta! 🎆</h2>
+        <p class="finale-desc">
+          Because a queen like you deserves nothing less than the entire night sky illuminated in your honor!
+        </p>
+
+        <button class="fireworks-btn" id="launchFireworksBtn">
+          <span>Launch Birthday Fireworks</span>
+          <span>✨🎆</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       11. HIGH-RESOLUTION LIGHTBOX MODAL
+       ======================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-content">
+      <button class="lightbox-close-btn" id="lightboxClose" title="Close Lightbox">&times;</button>
+      <button class="lightbox-nav-btn lightbox-prev" id="lightboxPrev" title="Previous Image">&#10094;</button>
+      
+      <img src="" alt="Enlarged Photo" class="lightbox-img" id="lightboxImg" />
+      
+      <div class="lightbox-caption-box">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-counter" id="lightboxCounter"></p>
+      </div>
+
+      <button class="lightbox-nav-btn lightbox-next" id="lightboxNext" title="Next Image">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       12. FOOTER
+       ======================================================================== -->
+  <footer class="romantic-footer">
+    <p>Crafted with infinite love for <strong>Shweta's Birthday</strong> <span class="footer-heart">❤️</span></p>
+    <p style="margin-top: 6px; font-size: 0.8rem; opacity: 0.7;">
+      May all your wishes come true today and every single day ahead.
+    </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
